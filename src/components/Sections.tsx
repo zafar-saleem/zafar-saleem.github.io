@@ -54,10 +54,10 @@ export function About() {
           <p className="mx-auto w-fit rounded-full bg-sky px-3 py-1 text-xs font-semibold text-brand">About</p>
           <AboutReveal
             blocks={[
-              { tag: "h2", id: "about-h", text: "Meet Your Website Development Partner", className: "mt-4 text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-4xl" },
-              { tag: "p", text: "I am Zafar, a website & landing page developer based in Lisbon, Portugal. I work with small businesses (SMEs), local service providers, indie hackers, startup founders, SaaS businesses and growing companies to create professional landing pages that communicate their value and encourage visitors to take action.", className: "mt-6 text-lg font-semibold leading-snug tracking-tight text-ink sm:text-xl md:text-xl lg:text-2xl" },
-              { tag: "p", text: "Whether you have a finished Figma design, an early product idea or an existing landing page that needs improvement, I can help turn it into a fast, responsive and search-friendly experience.", className: "mt-4 text-lg font-semibold leading-snug tracking-tight text-ink sm:text-xl md:text-xl lg:text-2xl" },
-              { tag: "p", text: "I handle the technical development, responsive implementation and launch, so you can focus on running your business.", className: "mt-4 text-lg font-semibold leading-snug tracking-tight text-ink sm:text-xl md:text-xl lg:text-2xl" },
+              { tag: "h2", id: "about-h", text: "About me", className: "mt-4 text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-4xl" },
+              { tag: "p", text: "I'm Zafar, a freelance website and landing page developer. I work with small businesses, local service providers, indie hackers, startup founders and SaaS companies on pages that explain their value and get visitors to act.", className: "mt-6 text-lg font-semibold leading-snug tracking-tight text-ink sm:text-xl md:text-xl lg:text-2xl" },
+              { tag: "p", text: "You can start with a finished Figma design, an early product idea or a landing page that needs work. I'll turn it into a fast, responsive page that search engines can read. I handle development, responsive layouts and launch, so you can get on with running your business.", className: "mt-4 text-lg font-semibold leading-snug tracking-tight text-ink sm:text-xl md:text-xl lg:text-2xl" },
+              // { tag: "p", text: "I handle the technical development, responsive implementation and launch, so you can focus on running your business.", className: "mt-4 text-lg font-semibold leading-snug tracking-tight text-ink sm:text-xl md:text-xl lg:text-2xl" },
             ]}
           />
         </div>
@@ -69,7 +69,7 @@ export function About() {
 export function Services() {
   return (
     <Section id="services" labelledBy="svc-h" className="sd-zoom">
-      <Heading id="svc-h" center sub="Everything you need to launch a professional landing page, handled by one developer.">Website & Landing Development</Heading>
+      <Heading id="svc-h" center sub="One developer handles everything from build to launch.">What I do</Heading>
       <ul className="grid gap-5 md:grid-cols-3">
         {SERVICES.map((s) => (
           <li key={s.title} className={`${card} sd-reveal sd-zoom`}>
@@ -85,7 +85,7 @@ export function Services() {
 export function Types() {
   return (
     <Section id="services" labelledBy="svc-h" className="sd-zoom flex flex-col gap-6">
-      <Heading id="svc-h" center sub="Every business has a different goal. Whether you're launching a product, attracting new customers or generating more enquiries, I build custom landing pages designed around what you want visitors to do next.">What Type of Website & Landing Page Do You Need?</Heading>
+      <Heading id="svc-h" center sub="Every business has a different goal, whether that's launching a product, attracting customers or getting more enquiries. I build custom landing pages around what you want visitors to do next.">What Type of Website Do You Need?</Heading>
       <ul className="grid gap-5 md:grid-cols-2 grid-cols-1">
         {TYPES.map((s, i) => (
           <li key={s.title} className={`${card} sd-reveal sd-zoom`}>
@@ -103,7 +103,7 @@ export function PremiumCta() {
     <Section className="!py-8">
       <div className="sd-zoom bg-navy px-6 py-14 text-center text-white sm:px-14">
         <h2 className="mx-auto max-w-2xl text-3xl font-extrabold sm:text-4xl">If you sell a premium product, you need a premium landing page.</h2>
-        <p className="mx-auto mt-4 max-w-lg text-sm text-white/80">Find out how I build pages that attract the right people and keep them around.</p>
+        <p className="mx-auto mt-4 max-w-lg text-sm text-white/80">See how I build pages that attract the right people and keep them reading.</p>
         <Link data-umami-event="book a premium consultation click logo click in CTA section" data-umami-event-location="Premium CTA section" href={SITE.bookingUrl} className={`${btnLight} mt-7`}>Book a free consultation</Link>
       </div>
     </Section>
@@ -134,7 +134,7 @@ export function Reviews() {
 export function Guarantees() {
   return (
     <Section labelledBy="g-h" className="!pt-0">
-      <Heading id="g-h" center sub="From the first conversation to launch, I keep the process straightforward. You bring your business goals and ideas; I handle the landing page development, technical details and launch.">How I Develop Your Website Or Landing Page?</Heading>
+      <Heading id="g-h" center sub="I keep the process simple. You bring your business goals and ideas, and I handle development, technical details and launch.">How I build your website or landing page</Heading>
       {/* Vertical timeline: cards zig-zag around a centre line on desktop and stack beside a left line on mobile.
           The line fills and each numbered circle lights up as the page scrolls (pure CSS scroll-driven animation). */}
       <div className="relative">
@@ -168,7 +168,7 @@ export function Guarantees() {
 export function Pricing() {
   return (
     <Section id="pricing" labelledBy="price-h">
-      <Heading id="price-h" center sub="Choose the right development package for your project.">Simple, Transparent Pricing</Heading>
+      <Heading id="price-h" center sub="Pick the package that fits your project.">Pricing</Heading>
       <ul className="grid gap-5 md:grid-cols-3">
         {PLANS.map((p) => (
           <li key={p.tag} className="sd-reveal sd-zoom">

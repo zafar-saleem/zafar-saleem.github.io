@@ -23,7 +23,7 @@ export const NAV: NavItem[] = [
   },
   { href: "/#pricing", label: "Pricing" },
   { href: "/projects", label: "Work" },
-  { href: "/resources", label: "Blog" },
+  // { href: "/resources", label: "Blog" },
   { href: "/#contact", label: "Contact" },
 ];
 
@@ -150,18 +150,18 @@ export const PROJECTS: Project[] = [
 export const PLAYGROUND_URL = "https://github.com/zafarsaleem";
 
 export const SERVICES = [
-  { title: "01. Design-to-development", text: "Turn your Figma designs, wireframes or visual concepts into a fully functional website & landing page." },
-  { title: "02. Responsive implementation", text: "Deliver a consistent experience across desktops, tablets and mobile devices." },
-  { title: "03. Conversion-focused development", text: "Structure the page around your offer, benefits, proof and primary call to action." },
-  { title: "04. Performance and SEO", text: "Build lightweight pages with good loading performance, accessible markup and search-friendly structure." },
-  { title: "05. Launch and handover", text: "Deploy your website & landing page, configure the essential technical elements and provide handover documentation." },
+  { title: "Design to development", text: "I turn Figma designs, wireframes or visual concepts into a working website or landing page." },
+  { title: "Responsive layouts", text: "The page looks and behaves the same across desktop, tablet and mobile." },
+  { title: "Conversion focus", text: "I structure the page around your offer, benefits, proof and main call to action." },
+  { title: "Performance and SEO", text: "Lightweight pages that load quickly, with accessible markup and a search-friendly structure." },
+  { title: "Launch and handover", text: "I deploy the site, set up the essential technical pieces and hand over documentation." },
 ];
 
 export const TYPES = [
-  { title: "SaaS & Startup Websites & Landing Pages", sub: "Turn your product into a compelling reason to sign up.", text: "Launching a SaaS product or growing a startup? Get a professional website or landing page that explains your product, communicates its value and encourages visitors to start a free trial, book a demo or sign up.", best: "SaaS founders, early-stage startups and software companies." },
-  { title: "Lead Generation Website & Landing Pages", sub: "Turn more of your visitors into qualified enquiries.", text: "Need more leads for your business? I develop conversion-focused websites & landing pages with clear messaging, persuasive calls to action and well-placed enquiry forms that make it easier for potential customers to contact you.", best: "Small businesses, service providers and businesses running advertising campaigns." },
-  { title: "Product Launch Website & Landing Pages", sub: "Build interest before your product goes live.", text: "Introducing a new product, service or business? Get a dedicated launch websites & landing page that highlights its benefits, builds anticipation and encourages visitors to join a waiting list, register their interest or make a purchase.", best: "Startup founders, entrepreneurs and businesses launching something new." },
-  { title: "Service Website & Landing Pages", sub: "Make your services easier to understand and buy.", text: "Give your core service the attention it deserves. I build focused service website & landing pages that communicate what you offer, demonstrate why customers should choose you and guide visitors towards requesting a quote or booking a consultation.", best: "Consultants, agencies, freelancers and local businesses." },
+  { title: "SaaS & startup websites", sub: "Turn your product into a compelling reason to sign up.", text: "Launching a SaaS product or growing a startup? I build a site or landing page that explains the product and gets visitors to start a free trial, book a demo or sign up.", best: "SaaS founders, early-stage startups and software companies." },
+  { title: "Lead generation landing pages", sub: "Turn more of your visitors into qualified enquiries.", text: "Need more leads? I build pages with clear messaging, strong calls to action and enquiry forms placed where visitors will actually use them.", best: "Small businesses, service providers and businesses running advertising campaigns." },
+  { title: "Product launch landing pages", sub: "Build interest before your product goes live.", text: "Introducing a new product, service or business? I build a dedicated launch page that covers its benefits and builds anticipation, with a waiting list, registration or purchase as the next step.", best: "Startup founders, entrepreneurs and businesses launching something new." },
+  { title: "Service landing pages", sub: "Make your services easier to understand and buy.", text: "I build focused pages for a single service. They explain what you offer, why customers should choose you, and how to request a quote or book a consultation.", best: "Consultants, agencies, freelancers and local businesses." },
   // { title: "Service Landing Pages", sub: "Make your services easier to understand and buy.", text: "Give your core service the attention it deserves. I build focused service landing pages that communicate what you offer, demonstrate why customers should choose you and guide visitors towards requesting a quote or booking a consultation.", best: "Consultants, agencies, freelancers and local businesses." },
 ];
 
@@ -216,11 +216,11 @@ export const clients = [
 ];
 
 export const GUARANTEES = [
-  { title: "01. Understand your business and goals", text: "We start with a conversation about your business, target customers and what you want your landing page to achieve. Whether that's generating leads, getting product sign-ups or booking more enquiries, we define the priorities before development begins." },
-  { title: "02. Plan the page and review the content", text: "We establish the page structure, key sections, messaging and calls to action. If you already have a Figma design, I'll review it. If you don't, we can discuss the structure and assets needed before development." },
-  { title: "03. Develop your website & landing page", text: "I turn the approved design or page structure into a responsive, fast-loading landing page. I focus on clear layouts, mobile usability, accessibility and search-engine-friendly implementation." },
-  { title: "04. Test, refine and launch", text: "Before launch, I check the page across screen sizes and browsers, test links and forms, and address any agreed revisions. Once everything is approved, I help get your website and landing page live." },
-  { title: "05. Handover and post-launch support", text: "You receive a completed website and landing page and the information you need to manage it. I also provide 10 days of post-launch bug support, so you have help if something covered by the agreed scope needs fixing." },
+  { title: "01. Understand your business and goals", text: "We talk about your business, your target customers and what the page should achieve, whether that's leads, sign-ups or enquiries. We agree the priorities before I write any code." },
+  { title: "02. Plan the page and review the content", text: "We settle the page structure, sections, messaging and calls to action. If you have a Figma design, I'll review it. If not, we'll work out the structure and assets needed first." },
+  { title: "03. Build the website", text: "I turn the approved design or structure into a responsive, fast-loading page, with attention to layout, mobile usability, accessibility and search-friendly code." },
+  { title: "04. Test and launch", text: "I check the page across screen sizes and browsers, test links and forms, and make the agreed revisions. Once you approve, I help get it live." },
+  { title: "05. Handover and support", text: "You get the finished site and the information you need to manage it. I also provide 10 days of post-launch bug support for anything covered by the agreed scope." },
 ];
 
 export const PLANS = [
@@ -231,25 +231,25 @@ export const PLANS = [
 
 export const FAQS = [
   { q: "How much does landing page development cost?", a: [
-    "The cost depends on your landing page's complexity, number of sections, design requirements and functionality. I provide a fixed-scope quote after understanding your requirements, so you know exactly what's included and what to expect before development begins.",
+    "It depends on complexity, the number of sections, design requirements and functionality. Once I understand what you need, I send a fixed-scope quote so you know what's included before development starts.",
   ] },
-  { q: "How long does it take to develop a landing page?", a: [
-    "Most landing page projects take approximately 2–3 weeks, depending on the complexity, content readiness and feedback turnaround. I'll confirm the expected timeline and project milestones before development starts.",
+  { q: "How long does it take?", a: [
+    "Most projects take about 2 to 3 weeks, depending on complexity, how ready the content is and how quickly feedback comes back. I confirm the timeline and milestones before starting.",
   ] },
-  { q: "Can you build a landing page from my Figma design?", a: [
-    "Yes. I can convert your Figma design into a responsive, production-ready landing page using React, Next.js and TypeScript. I'll implement your approved layouts, typography, colours and interactive elements while ensuring the page works across desktop, tablet and mobile devices.",
+  { q: "Can you build from my Figma design?", a: [
+    "Yes. I convert Figma designs into responsive, production-ready pages using React, Next.js and TypeScript, keeping your approved layouts, typography, colours and interactions across desktop, tablet and mobile.",
   ] },
-  { q: "Will my landing page be mobile-friendly and SEO-friendly?", a: [
-    "Yes. Every landing page I develop is responsive and built with SEO fundamentals in mind, including semantic HTML, structured headings, metadata, descriptive image alt text and performance optimisation. These practices provide a solid technical foundation but don't guarantee search rankings.",
+  { q: "Will the website be mobile-friendly and SEO-friendly?", a: [
+    "Yes. Every page is responsive and built with semantic HTML, structured headings, metadata, descriptive image alt text and performance optimisation. That gives you a solid technical base, though it doesn't guarantee rankings.",
   ] },
   { q: "Can you build a landing page that generates leads or product sign-ups?", a: [
-    "Yes. I develop landing pages around specific business goals, such as generating enquiries, collecting leads, encouraging SaaS sign-ups or booking consultations. This can include clear calls to action, enquiry forms, product information and trust-building elements. Actual conversion results depend on your offer, audience and traffic quality.",
+    "Yes. I build pages around a specific goal such as enquiries, leads, SaaS sign-ups or consultation bookings, with clear calls to action, forms, product information and trust-building elements. Actual results depend on your offer, audience and traffic quality.",
   ] },
-  { q: "What happens after my landing page is launched?", a: [
-    "Once your landing page is live, I'll provide the agreed project files and handover information, along with 30 days of post-launch bug support. Any additional features or changes outside the agreed project scope can be discussed separately.",
+  { q: "What happens after the launch?", a: [
+    "You get the project files and handover information, plus 10 days of post-launch bug support. Features or changes outside the agreed scope are discussed separately.",
   ] },
-  { q: "How do I get started with a landing page project?", a: [
-    "Book a free 30-minute call or contact me with a brief description of your project. We'll discuss your goals, design, functionality and timeline. After understanding your requirements, I'll send you a fixed-scope proposal within 48 hours.",
+  { q: "How do I get started?", a: [
+    "Book a free 30-minute call or send a short description of your project. We'll cover goals, design, functionality and timeline, and I'll send a fixed-scope proposal within 48 hours.",
   ] }
 ];
 

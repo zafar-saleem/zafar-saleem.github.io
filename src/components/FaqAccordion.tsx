@@ -8,7 +8,7 @@ export default function FaqAccordion({ items, name = "faq" }: { items: { q: stri
     <div className="grid gap-4">
       {items.map((f, i) => (
         <details key={f.q} name={name} open={i === 0} className="faq-acc group sd-reveal sd-zoom border border-sky bg-white">
-          <summary className="flex cursor-pointer list-none items-center gap-4 p-6 text-left [&::-webkit-details-marker]:hidden">
+          <summary className="flex cursor-pointer list-none items-center gap-4 p-3 text-left [&::-webkit-details-marker]:hidden">
             <span className="text-xs font-bold text-brand" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
             <h3 className="flex-1 font-bold">{f.q}</h3>
             <svg viewBox="0 0 12 12" aria-hidden="true" className="size-4 shrink-0 text-brand transition-transform duration-200 group-open:rotate-180" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
